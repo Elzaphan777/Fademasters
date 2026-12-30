@@ -1,5 +1,4 @@
-// Your WhatsApp number: country code then number, digits only.
-// Ghana is 233, and you drop the leading 0.
+
 const WHATSAPP_NUMBER = "";
 
 const toggle = document.querySelector(".menu-toggle");
