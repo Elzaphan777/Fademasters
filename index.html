@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fade Masters Barbershop offers professional haircuts and grooming services in Kumasi.">
+    <title>Fade Masters</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main navigation">
+        <a class="logo" href="#hero">Fade Masters</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+        <ul id="menu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Fade Masters</h1>
+        <p>Professional haircuts and grooming in Kumasi.</p>
+        <a class="button" href="#contact">Book an appointment</a>
+    </section>
+    <section id="services" aria-labelledby="services-title">
+        <h2 id="services-title">Our Services</h2>
+        <ul class="grid">
+            <li class="card">
+                <h3>Haircut</h3>
+                <p>Fades, tapers and classic cuts.</p>
+                <p class="price">GH₵ [price]</p>
+            </li>
+            <li class="card">
+                <h3>Beard trim</h3>
+                <p>Shaping and line-up for a neat finish.</p>
+                <p class="price">GH₵ [price]</p>
+            </li>
+            <li class="card">
+                <h3>Kids' cut</h3>
+                <p>Patient, tidy cuts for children.</p>
+                <p class="price">GH₵ [price]</p>
+            </li>
+            <li class="card">
+                <h3>Hair dye</h3>
+                <p>Colour for hair or beard.</p>
+                <p class="price">GH₵ [price]</p>
+            </li>
+        </ul>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Us</h2>
+        <p>Fade Masters is a barbershop in Kumasi offering professional haircuts and grooming. [Add your story: when you opened, who cuts, and what makes the shop different.]</p>
+    </section>
+    <section id="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">Style Ideas</h2>
+        <p class="note">
+        <ul class="grid">
+            <li class="tile" data-src="cut1.jpg" data-alt="Low fade, side view">Photo 1</li>
+            <li class="tile" data-src="cut2.jpg" data-alt="High-top fade with a sharp line-up">Photo 2</li>
+            <li class="tile" data-src="cut3.jpg" data-alt="Shaped beard with a short haircut">Photo 3</li>
+            <li class="tile" data-src="cut4.jpg" data-alt="Boy with a neat haircut in a barber's chair">Photo 4</li>
+        </ul>
+    </section>
+    <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact Us</h2>
+        <div class="contact-layout">
+            <address>
+                <p><strong>Location:</strong> [street / area], Kumasi</p>
+                <p><strong>Phone:</strong> [phone number]</p>
+                <p><strong>Hours:</strong> [days and times]</p>
+            </address>
+            <form id="booking-form">
+                <label for="name">Your name</label>
+                <input id="name" name="name" autocomplete="name" required>
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                    <option>Haircut</option>
+                    <option>Beard trim</option>
+                    <option>Kids' cut</option>
+                    <option>Hair dye</option>
+                </select>
+                <label for="date">Preferred date</label>
+                <input id="date" name="date" type="date" required>
+                <label for="time">Preferred time</label>
+                <input id="time" name="time" type="time" required>
+                <button type="submit" class="button">Book on WhatsApp</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </div>
+    </section>
+</main>
+<footer>
+    <p>&copy; <span id="year"></span> Fade Masters</p>
+</footer>
+</body>
+</html>
